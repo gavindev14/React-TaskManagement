@@ -88,7 +88,7 @@ const Header = () => {
               trigger="legacy"
             >
               <PopoverHeader>
-                Yamina Msallem
+                Gavin Beck
               </PopoverHeader>
               <PopoverBody>
                 <ListGroup>
